@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ControllerHub - Acerca de nosotros</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .about-us-container {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 3rem;
+            background-color: var(--card-background);
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+            line-height: 1.7;
+        }
+        .about-us-container h2 {
+            text-align: center;
+            font-size: 2.8rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+        .about-us-container h3 {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+        .about-us-container p, .about-us-container ul {
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+        .about-us-container ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .about-us-container ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .about-us-container ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        .final-quote {
+            text-align: center;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: #E0E0E0;
+            margin-top: 3rem;
+            padding: 1.5rem;
+            background-color: #2a2a50;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 8px;
+        }
+
+        .contact-form {
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 0.8rem 1rem;
+            border: 2px solid var(--primary-color);
+            background-color: #2a2a50;
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 10px rgba(37, 117, 252, 0.3);
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: #888;
+        }
+
+        .contact-form button {
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .contact-form button:hover {
+            background: linear-gradient(90deg, #2575fc, #6a11cb);
+            transform: scale(1.02);
+        }
+
+        #resultado {
+            margin-top: 1rem;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            color: #4BB543;
+            background-color: rgba(75, 181, 67, 0.1);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        #resultado.visible {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1><a href="index.html" style="text-decoration: none; color: white;">ControllerHub</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">Products</a>
+                        <div class="dropdown-content">
+                            <a href="controllers.html">Controllers</a>
+                            <a href="chargers.html">Chargers</a>
+                            <a href="wheels.html">Wheels</a>
+                            <a href="headsets.html">Headsets</a>
+                        </div>
+                    </li>
+                    <li><a href="embajadores.html">Ambassadors</a></li>
+                    <li><a href="acerca-de-nosotros.html">About Us</a></li>
+                    <li><a href="articulos.html">Articles</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Search...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="header-icons">
+                    <a href="#" class="icon-link"><i class="fas fa-shopping-cart"></i></a>
+                    <a href="#" class="icon-link"><i class="fas fa-user"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="about-us-container">
+            <h2>Acerca de nosotros 🎮✨</h2>
+            <p>En <strong>ControllerHub</strong> vivimos y respiramos videojuegos. Sabemos que cada gamer busca más que solo jugar: quiere una experiencia única, con estilo, comodidad y accesorios que marquen la diferencia.</p>
+            <p>Por eso nos especializamos en accesorios gamer:</p>
+            <ul>
+                <li>Controles personalizados para que tu mando sea tan único como tu manera de jugar.</li>
+                <li>Fundas, cargadores y cables oficiales de las principales compañías.</li>
+                <li>Accesorios originales y de calidad que elevan tu setup al siguiente nivel.</li>
+            </ul>
+        
+            <h3>💡 Nuestra misión</h3>
+            <p>Darle a cada jugador la posibilidad de expresarse, personalizar su experiencia y disfrutar de productos que combinen diseño, funcionalidad y calidad.</p>
+        
+            <h3>🔥 Lo que nos hace diferentes</h3>
+            <p>No somos solo una tienda, somos gamers como tú. Probamos, seleccionamos y recomendamos los mejores productos para que cada compra sea segura, confiable y con ese toque gamer que buscas.</p>
+        
+            <h3>⚡ Tu ventaja</h3>
+            <ul>
+                <li>Productos originales y personalizados.</li>
+                <li>Atención cercana, rápida y transparente.</li>
+                <li>Envíos a todo México con la seguridad de que tu compra está protegida.</li>
+            </ul>
+        
+            <p class="final-quote">Porque para nosotros, un buen accesorio puede ser la diferencia entre la victoria y el respawn. 🚀</p>
+
+            <h3>Contact Us</h3>
+            <div class="contact-form">
+                <input type="text" id="inputName" placeholder="Nombre Completo">
+                <input type="number" id="inputPhone" placeholder="Número de Teléfono">
+                <input type="email" id="inputEmail" placeholder="Correo Electrónico">
+                <button id="btnEnviar">Enviar</button>
+                <div id="resultado"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Social</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 ControllerHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
